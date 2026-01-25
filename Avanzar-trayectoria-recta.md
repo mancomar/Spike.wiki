@@ -7,7 +7,10 @@ Una vez conectado, en caso de que no lo detecte a la primera podemos pulsar el b
 
 ## Trayectoria rectilínea
 Vamos a poner un ejemplo en el que tenemos diferentes modos de realizar un recorrido rectilíneo, por tiempo y por rotaciones, el control de programa es por tiempo, este se realiza con un "wait", esta estructura la podemos considerar de control de programa.  
-<img width="250" height="200 alt="1-avanzar" src="https://github.com/user-attachments/assets/cc6229cb-d2bb-45a5-945e-7aeb8210af6c" />
 
-En este programa el robot avanza una rotación al 50%. Las ruedas de nuestro robot son de 57mm de diámetro, por lo que el avance de una rotación son 179mm. Podemos proponer a los alumnos diferentes cálculos con el perímetro de una circunferencia, ya que en una rotación la distancia recorrida coincide con el perímetro.  
-<img width="444" height="250" alt="1-avanzar" src="https://github.com/user-attachments/assets/66507855-ba51-4808-a2d1-821546bda7b4" /> 
+<img width="350" height="320" alt="1-avanzar" src="https://github.com/user-attachments/assets/cc6229cb-d2bb-45a5-945e-7aeb8210af6c" />
+
+En este programa el robot avanza una rotación al 50%. Las ruedas de nuestro robot son de 57mm de diámetro, por lo que el avance de una rotación son 179mm. Podemos proponer a los alumnos diferentes cálculos con el perímetro de una circunferencia, ya que en una rotación la distancia recorrida coincide con el perímetro.   
+<img width="444" height="250" alt="1-avanzar" src="https://github.com/user-attachments/assets/66507855-ba51-4808-a2d1-821546bda7b4" />   
+
+Los programa se pueden descargar en el número de programa que seleccionemos, así vamos creando un menú con los diferentes programas.  
