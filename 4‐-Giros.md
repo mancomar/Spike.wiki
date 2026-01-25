@@ -3,4 +3,9 @@ En las rotaciones podemos fijar el sentido de giro y la potencia de giro. Siendo
 En nuestro ejemplo la distancia entre ruedas es 100mm por lo que recorrería una distancia de 314,16mm, para una rotación en el sitio (con una arco completamente cerrado), para ello si lo marcamos en grados necesitamos unos 627 grados de rueda para que el robot gire 365 grados.
 Ahora vamos a comparar el control de giros por rotaciones y por girosensor, para ello usamos una nueva estructrua de control, el "wait", esperar hasta que se de una condición para poder continuar con la estructura de programa.  
 
-<img width="529" height="435" alt="4-giro_gyro" src="https://github.com/user-attachments/assets/f41fb5dd-c93f-486b-a9e0-7dd38c4f9392" />
+<img width="529" height="435" alt="4-giro_gyro" src="https://github.com/user-attachments/assets/f41fb5dd-c93f-486b-a9e0-7dd38c4f9392" />  
+
+Una funcionalidad de Spike es que permite crear funciones, en este ejemplo tenemos una que nos permite configurar diferentes giros usando el girosensor. Puede ser muy útil si calibramos los giros en un primer lugar y luego solamente tenemos que introducir el valor.  
+
+
+<img width="1104" height="609" alt="5-giro-func" src="https://github.com/user-attachments/assets/7c283952-085c-4313-b579-6d4de9c8ea65" />
