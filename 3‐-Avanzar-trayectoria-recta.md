@@ -6,7 +6,7 @@ Una vez conectado, en caso de que no lo detecte a la primera podemos pulsar el b
 
 
 ## Trayectoria rectilínea
-Vamos a poner un ejemplo en el que tenemos diferentes modos de realizar un recorrido rectilíneo, por tiempo y por rotaciones, el control de programa es por tiempo, este se realiza con un "wait", esta estructura la podemos considerar de control de programa.  
+Vamos a poner un ejemplo en el que mostramos diferentes modos de realizar un desplazamiento recto, por tiempo y por rotaciones, el control de programa es por tiempo, este se realiza con un "wait", esta estructura la podemos considerar de control de programa.  
 
 <img width="350" height="320" alt="1-avanzar" src="https://github.com/user-attachments/assets/cc6229cb-d2bb-45a5-945e-7aeb8210af6c" />
 
