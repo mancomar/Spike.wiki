@@ -11,7 +11,7 @@ También es posible usar la aplicación vía web en el enlace [Lego Spike](https
 Podemos añadir nuevas funcionalidades pulsando en añadir extensiones.  
 <img width="220" height="180" alt="añadir_Ext" src="https://github.com/user-attachments/assets/8ccae290-2256-409f-9a9a-651f3a9cff9f" />  
 
-Algunas extensiones interesantes y recomendables son las de "Más movimiento", "Más motores" y "Más sensores". Solamente tenemos que seleccionarlas y se añaden al panel de programación, apareciendo más apartados dentro de los bloques de programación.
+Algunas extensiones interesantes y recomendables son las de "Más movimiento", "Más motores" y "Más sensores". Solamente tenemos que seleccionarlas y se añaden al panel de programación, mostrándose más apartados dentro de los bloques de programación.
 <img width="1000" height="500" alt="extensiones" src="https://github.com/user-attachments/assets/c1c90fe9-7bc1-4509-b205-c2dfa6eac190" />
 
 ## Primer programa
