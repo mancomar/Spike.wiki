@@ -12,6 +12,8 @@ Por otra parte Spike nos permite crear funciones, en este ejemplo tenemos una qu
 
 
 
-Si queremos ganar en fiabilidad podemos especificar como esta colocado nuestro hub en el robot. Para acceder a este bloque tenemos que tener habilitado más sensores.
+Si queremos ganar en fiabilidad podemos especificar como esta colocado nuestro hub en el robot. Para acceder a este bloque tenemos que tener habilitado más sensores.  
+Debemos tener en consideración que la orientación del hub en nuestro robot condiciona mucho los giros.  
+
 
 <img width="480" height="270" alt="9-establecer orientacion" src="https://github.com/user-attachments/assets/01d0e0a7-2ad5-4c10-a101-3e2542d45975" />
