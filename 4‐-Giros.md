@@ -5,7 +5,7 @@ Ahora vamos a comparar el control de giros por rotaciones y por girosensor, para
 
 <img width="529" height="435" alt="4-giro_gyro" src="https://github.com/user-attachments/assets/f41fb5dd-c93f-486b-a9e0-7dd38c4f9392" />  
 
-Una funcionalidad de Spike es que permite crear funciones, en este ejemplo tenemos una que nos permite configurar diferentes giros usando el girosensor. Puede ser muy útil si calibramos los giros en un primer lugar y luego solamente tenemos que introducir el valor.  
+Por otra parte Spike nos permite crear funciones, en este ejemplo tenemos una que nos permite configurar diferentes giros usando el girosensor. Puede ser muy útil si calibramos los giros en un primer lugar y luego solamente tenemos que introducir el valor.  
 
 
 <img width="1104" height="609" alt="5-giro-func" src="https://github.com/user-attachments/assets/7c283952-085c-4313-b579-6d4de9c8ea65" />
