@@ -8,4 +8,10 @@ Ahora vamos a comparar el control de giros por rotaciones y por girosensor, para
 Por otra parte Spike nos permite crear funciones, en este ejemplo tenemos una que nos permite configurar diferentes giros usando el girosensor. Puede ser muy útil si calibramos los giros en un primer lugar y luego solamente tenemos que introducir el valor.  
 
 
-<img width="1104" height="609" alt="5-giro-func" src="https://github.com/user-attachments/assets/7c283952-085c-4313-b579-6d4de9c8ea65" />
+<img width="1104" height="609" alt="5-giro-func" src="https://github.com/user-attachments/assets/7c283952-085c-4313-b579-6d4de9c8ea65" />  
+
+
+
+Si queremos ganar en fiabilidad podemos especificar como esta colocado nuestro hub en el robot. Para acceder a este bloque tenemos que tener habilitado más sensores.
+
+<img width="480" height="270" alt="9-establecer orientacion" src="https://github.com/user-attachments/assets/01d0e0a7-2ad5-4c10-a101-3e2542d45975" />
