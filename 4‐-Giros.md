@@ -1,4 +1,4 @@
-En las rotaciones podemos fijar el sentido de giro y la potencia de giro. Siendo el valor del giro la amplitud del arco recorrido, siendo mayor el radio del arco para un valor 0 y con el valor de 100 giraría en la misma posición.
+Cuando configuramos las rotaciones en Spike podemos fijar sentido y valor de giro así como la potencia de giro. Al especificar el valor del giro fijamos la amplitud del arco recorrido, siendo mayor el radio del arco para un valor pequeño, mientras que para un valor de 100 giraría en la misma posición.  
 <img width="471" height="275" alt="2-rotación" src="https://github.com/user-attachments/assets/f7ff7c0d-b5a6-4a77-8c84-080e6e158f12" />
 En nuestro ejemplo la distancia entre ruedas es 100mm por lo que recorrería una distancia de 314,16mm, para una rotación en el sitio (con una arco completamente cerrado), para ello si lo marcamos en grados necesitamos unos 627 grados de rueda para que el robot gire 365 grados.
 Ahora vamos a comparar el control de giros por rotaciones y por girosensor, para ello usamos una nueva estructrua de control, el "wait", esperar hasta que se de una condición para poder continuar con la estructura de programa.  
