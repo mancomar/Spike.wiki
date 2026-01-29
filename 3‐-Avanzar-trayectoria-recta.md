@@ -6,6 +6,7 @@ Una vez conectado, en caso de que no lo detecte a la primera podemos pulsar el b
 
 
 ## Trayectoria rectilínea
+Para realizar movimientos con el robot son muy importantes las ruedas, unas ruedas con mucho agarre (generalmente anchas) describen recorridos rectos con más fiabilidad. También el tipo de superficie, si la lona es muy resbaladiza los movimientos pierden fiabilidad. En la FLL el tablero de la edición pasada era muy resbaladizo era como patinar en una pista de hielo.  
 Vamos a poner un ejemplo en el que mostramos diferentes modos de realizar un desplazamiento recto, por tiempo y por rotaciones.En el control de programa por tiempo usamos un "wait", esta estructura la podemos considerar de control de programa.  
 
 <img width="350" height="320" alt="1-avanzar" src="https://github.com/user-attachments/assets/cc6229cb-d2bb-45a5-945e-7aeb8210af6c" />
